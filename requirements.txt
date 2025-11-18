@@ -1,0 +1,37 @@
+onnxruntime
+sounddevice
+num2words
+
+# Wake word detection (Porcupine)
+pvporcupine
+pyaudio
+
+# Speech Recognition
+SpeechRecognition
+# Optional dependencies (if using dotenv or managing secrets)
+python-dotenv
+
+# LangChain core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-community
+langchain-openai
+openai
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+sentence-transformers
+torch
+torchvision
+torchaudio
+grandalf
+faiss-cpu
+
+# For Webscraping
+selenium 
+webdriver-manager
